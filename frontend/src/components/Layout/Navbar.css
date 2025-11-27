@@ -1,0 +1,65 @@
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  padding: 1.5rem 0;
+  margin-bottom: 3rem;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.navbar-menu a {
+  color: #666666;
+  font-weight: 300;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu a:hover {
+  color: #1a1a1a;
+}
+
+.navbar-user {
+  color: #999999;
+  font-size: 0.85rem;
+  font-weight: 300;
+}
+
+.navbar-logout {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  font-weight: 300;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.navbar-logout:hover {
+  background-color: #000000;
+  transform: translateY(-1px);
+}
+

@@ -1,0 +1,155 @@
+.product-list {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.page-header h1 {
+  color: #1a1a1a;
+  font-weight: 300;
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+  margin-right: 23px;
+}
+
+.btn-primary {
+  padding: 1rem 2rem;
+  background-color: #1a1a1a;
+  color: white;
+  font-weight: 300;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #000000;
+  transform: translateY(-2px);
+}
+
+.products-table-container {
+  background: white;
+  border: 1px solid #f0f0f0;
+  overflow-x: auto;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.products-table thead {
+  background-color: #fafafa;
+}
+
+.products-table th {
+  padding: 1.5rem 2rem;
+  text-align: left;
+  font-weight: 300;
+  color: #1a1a1a;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.products-table td {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #f5f5f5;
+  color: #666666;
+  font-weight: 300;
+}
+
+.products-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  font-size: 10px;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid;
+}
+
+.status-badge.active {
+  background-color: transparent;
+  color: #1a1a1a;
+  border-color: #1a1a1a;
+}
+
+.status-badge.inactive {
+  background-color: transparent;
+  color: #888888;
+  border-color: #888888;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-edit {
+  padding: 0.6rem 1.2rem;
+  background-color: #1a1a1a;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-edit:hover {
+  background-color: #000000;
+  transform: translateY(-1px);
+}
+
+.btn-delete {
+  padding: 0.6rem 1.2rem;
+  background-color: transparent;
+  color: #888888;
+  border: 1px solid #888888;
+  font-size: 0.8rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+  background-color: #888888;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+

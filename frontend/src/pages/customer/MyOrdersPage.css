@@ -1,0 +1,149 @@
+.my-orders {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem;
+}
+
+.my-orders h1 {
+  color: #1a1a1a;
+  margin-bottom: 3rem;
+  font-weight: 300;
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 6rem 3rem;
+  background: white;
+  border: 1px solid #f0f0f0;
+}
+
+.empty-state p {
+  color: #888888;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.order-card {
+  background: white;
+  padding: 2.5rem;
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+
+.order-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #1a1a1a;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.order-card:hover::before {
+  transform: scaleX(1);
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.order-header h3 {
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+  font-weight: 300;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.order-date {
+  color: #888888;
+  font-size: 0.85rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.order-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  color: #666666;
+  font-weight: 300;
+}
+
+.order-details strong {
+  color: #1a1a1a;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.85rem;
+}
+
+.paid {
+  color: #1a1a1a;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.unpaid {
+  color: #888888;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.loading,
+.error-message {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.error-message {
+  color: #dc2626;
+  background-color: #fee2e2;
+  border-radius: 6px;
+}
+
+.btn-create-order {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #1a1a1a;
+  color: white;
+  font-weight: 300;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #000000;
+  transform: translateY(-2px);
+}
+

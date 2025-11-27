@@ -1,0 +1,11 @@
+.order-status-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  font-size: 10px;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid;
+  background: transparent;
+}
+
